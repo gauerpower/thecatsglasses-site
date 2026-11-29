@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merch | The Cat's Glasses</title>
+    <meta name="description" content="Order shirts, hats, posters, and CDs from The Cat's Glasses. 100% of proceeds go directly toward funding the music.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .merch-hero-img {
+            width: 100%;
+            max-width: 100%;
+            max-height: none;
+        }
+        .merch-pricing-box {
+            text-align: center;
+        }
+        .merch-pricing-list {
+            list-style: none;
+            margin: 0.75rem 0 1.25rem 0;
+            padding-left: 0;
+        }
+        .merch-pricing-list li {
+            margin-bottom: 0.4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>The Cat's Glasses</h1>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="listen-watch.html">Listen &amp; Watch</a></li>
+                <li><a href="epk.html">EPK</a></li>
+                <li><a href="merch.html" class="active">Merch</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="merch">
+            <h2>Cat's Glasses Merch</h2>
+
+                <img src="images/merch.png" alt="Photo of Cat's Glasses merchandise" class="merch-hero-img">
+                <br>
+
+            <p>If you enjoy our music and want to show your support, we have merch available! (Who doesn't love pictures of cats?) Merch orders help us finance future projects and build new audiences.</p>
+
+            <p>To order, email <a href="mailto:catsglassesband@gmail.com">catsglassesband@gmail.com</a>. Payments can be accepted through Venmo, Paypal, Zelle, Cash App, or check (or cash if buying in-person at a show). We process all transactions ourselves without using third-party vendors, so 100% of your purchase goes towards funding the music.</p>
+
+            <div class="service-card merch-pricing-box">
+                <p>Available Items: Shirts, Hats, Posters, CD's</p>
+                <ul class="merch-pricing-list">
+                    <li>Any one item $25</li>
+                    <li>2 items $45</li>
+                    <li>3 items $65</li>
+                    <li>4 items $80</li>
+                    <li>Each additional item $20</li>
+                </ul>
+                <p style="margin-bottom: 0;">Shipping and handling rates may apply. Free pickup available for locations metro Denver.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Horn Star Music LLC <span id="current-year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News &amp; Press | The Cat's Glasses</title>
+    <meta name="description"
+        content="Latest news, press coverage, album announcements, and upcoming show highlights from The Cat's Glasses.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .news-card-photo {
+            width: 100%;
+            max-width: 560px;
+            aspect-ratio: 16 / 9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 1rem auto 1.25rem auto;
+        }
+
+        .news-card-actions {
+            text-align: center;
+            margin-top: 1.25rem;
+        }
+
+        .news-card-actions .button {
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>The Cat's Glasses</h1>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="listen-watch.html">Listen &amp; Watch</a></li>
+                <li><a href="epk.html">EPK</a></li>
+                <li><a href="merch.html">Merch</a></li>
+                <li><a href="news.html" class="active">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="news-press">
+            <h2>News &amp; Press</h2>
+            <!-- News Card 3 -->
+            <div class="service-card">
+                <h3>The Cat's Glasses receives a Jazz Road tour grant<br>(September 2025)</h3>
+                <div class="media-container news-card-photo">
+                    <img src="images/news/jazz_road.png">
+                </div>
+                <p>We're going on tour for the first time! We'll be bringing our brand of goofy-serious jazz fusion to
+                    Wyoming and Montana in April 2026.</p>
+                <p>Our Mountain West 2026 tour has been made possible by a grant from Jazz Road, a national initiative
+                    of South Arts.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>The Cat's Glasses on KGNU's Top Charts<br>(February 2025)</h3>
+                <div class="media-container news-card-photo">
+                    <img src="images/news/kgnu.jpeg">
+                </div>
+                <p>Local radio station KGNU (99.1 FM Denver / 88.5 FM Boulder / 98.7 FM Fort Collins) has featured The
+                    Cat's Glasses on
+                    their Top Jazz/Classical/Modern charts!</p>
+                <div class="news-card-actions">
+                    <a href="https://kgnu.org/" target="_blank" rel="noopener noreferrer" class="button">Listen on
+                        KGNU.org</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <h3>The Cat's Glasses on Colorado radio (December 2024)</h3>
+                <div class="media-container news-card-photo">
+                    <img src="images/news/radio_composite.png">
+                </div>
+                <p>The Cat's Glasses can now be heard on radio stations throughout most of Colorado!</p>
+                <div class="news-card-actions">
+                    <a href="https://sites.google.com/view/koycradio/home" target="_blank" rel="noopener noreferrer"
+                        class="button">Listen on KOYC (Pueblo)</a> <a href="https://www.kvnf.org/" target="_blank"
+                        rel="noopener noreferrer" class="button">Listen on KVNF (Western Slope)</a>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <h3>The Cat's Glasses featured in 303 Magazine<br>(January 2025)</h3>
+                <div class="media-container news-card-photo">
+                    <img src="images/news/303_logo.png">
+                </div>
+                <p>Reviewer James Lane remarked about our tune "Jouer" (The Title Is In French): "The atmosphere is
+                    filled with good, happy vibes, capturing the essence of a live jam session that feels perfectly
+                    orchestrated."</p>
+                <div class="news-card-actions">
+                    <a href="https://303magazine.com/2025/01/new-colorado-music-you-should-know-january-edition-3/"
+                        target="_blank" rel="noopener noreferrer" class="button">Read Article</a>
+                </div>
+            </div>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Horn Star Music LLC <span id="current-year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>

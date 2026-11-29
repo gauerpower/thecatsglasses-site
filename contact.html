@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Cat's Glasses</title>
+    <meta name="description" content="Contact The Cat's Glasses for booking inquiries, merch orders, and general questions, or connect on Instagram, YouTube, Threads, and Bluesky.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-card {
+            text-align: center;
+        }
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.25rem;
+        }
+        .social-links .button {
+            margin-top: 0;
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>The Cat's Glasses</h1>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="listen-watch.html">Listen &amp; Watch</a></li>
+                <li><a href="epk.html">EPK</a></li>
+                <li><a href="merch.html">Merch</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <!-- Email Box -->
+            <div class="service-card contact-card">
+                <h3>Email</h3>
+                <p style="margin-bottom: 0;">
+                    Email for booking inquiries, merch orders, and any other questions:<br>
+                    <a href="mailto:catsglassesband@gmail.com">catsglassesband@gmail.com</a>
+                </p>
+            </div>
+
+            <!-- Social Media -->
+            <div class="service-card contact-card">
+                <h3>Social Media</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/catsglassesband/" target="_blank" rel="noopener noreferrer" class="button">Instagram: @catsglassesband</a>
+                    <a href="https://www.youtube.com/@catsglassesband" target="_blank" rel="noopener noreferrer" class="button">YouTube: @catsglassesband</a>
+                    <a href="https://www.threads.net/@catsglassesband" target="_blank" rel="noopener noreferrer" class="button">Threads: @catsglassesband</a>
+                    <a href="https://bsky.app/profile/thecatsglasses.bsky.social" target="_blank" rel="noopener noreferrer" class="button">Bluesky: @thecatsglasses</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Horn Star Music LLC <span id="current-year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

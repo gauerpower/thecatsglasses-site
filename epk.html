@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPK | The Cat's Glasses</title>
+    <meta name="description"
+        content="Electronic Press Kit (EPK) for The Cat's Glasses — bio, audio/video links, booking contact, logos, and photos.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .epk-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.25rem;
+        }
+
+        .epk-buttons .button {
+            margin-top: 0;
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+        }
+
+        .bio-subheading {
+            font-family: 'Cinzel', Georgia, serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            color: var(--text-primary);
+            margin: 1.5rem 0 0.75rem 0;
+            text-align: center;
+        }
+
+        .contact-social-card {
+            text-align: center;
+        }
+
+        .logos-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.25rem;
+        }
+
+        @media (max-width: 600px) {
+            .logos-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .logo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-width: 0;
+        }
+
+        .logo-box {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 0 0.65rem 0;
+        }
+
+        .logo-desc {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        .photos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1rem;
+            margin-top: 1.25rem;
+        }
+
+        @media (max-width: 600px) {
+            .photos-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        .photo-box {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 0.75rem;
+        }
+
+        .epk-note-center {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h1>The Cat's Glasses</h1>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="listen-watch.html">Listen &amp; Watch</a></li>
+                <li><a href="epk.html" class="active">EPK</a></li>
+                <li><a href="merch.html">Merch</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Bio -->
+        <h2>EPK</h2>
+        <section id="bio">
+            <div class="service-card">
+                <h3>Bio</h3>
+
+                <h4 class="bio-subheading">SHORT VERSION:</h4>
+                <p>The Cat's Glasses is a Denver-based, genre-bending instrumental fusion band with a sound influenced
+                    by jazz, jam bands, neo-soul, funk, and classic rock. They play goofy music, they play serious
+                    music, and they always put on a show that's high-energy and fun. Fans have remarked, "They’re sick,
+                    they’re jazzy, they’re funky, they will blow your mind."</p>
+
+                <h4 class="bio-subheading">LONG VERSION:</h4>
+                <p>The Cat's Glasses is a Denver-based, genre-bending instrumental fusion band, with a sound influenced
+                    by jazz, jam bands, neo-soul, funk, and classic rock. They play goofy music, they play serious
+                    music, and they always put on a show that's high-energy and fun.</p>
+
+                <p>
+                    Fans are saying:<br>
+                    "Tight music, great energy, they play out of the box and think off the stage."<br>
+                    "I couldn't believe the depth and the intricacy of every tune, and the sense of humor shining
+                    through all of it."<br>
+                    "They’re sick, they’re jazzy, they’re funky, they will blow your mind."
+                </p>
+
+                <p>After over a decade of collaborating on original music projects as a professional trombonist and
+                    arranger, bandleader Jon Gauer started The Cat's Glasses as a vehicle for his own music. Members of
+                    The Cat's Glasses are also active elsewhere in the Colorado music scene, performing with groups such
+                    as Hand Turkey, Dr. Lunch, Brass Animals, Otone Brass Band, Moderno, Colorado Jazz Repertory
+                    Orchestra, and many more.</p>
+            </div>
+        </section>
+
+        <!-- Audio/Video -->
+        <section id="audio-video">
+            <div class="service-card">
+                <h3>Audio/Video</h3>
+                <div class="epk-buttons">
+                    <a href="https://www.youtube.com/@Catsglassesband" target="_blank" rel="noopener noreferrer"
+                        class="button">The Cat's Glasses on YouTube</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on
+                        Spotify</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on Apple
+                        Music</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Social Media -->
+        <section id="contact-social">
+            <div class="service-card contact-social-card">
+                <h3>Contact &amp; Social Media</h3>
+                <p>Feel free to email with questions or concerns. We are happy to provide download links for our audio
+                    or video content if needed.</p>
+                <div class="epk-buttons">
+                    <a href="mailto:catsglassesband@gmail.com" target="_blank" rel="noopener noreferrer"
+                        class="button">Email catsglassesband@gmail.com</a>
+
+                    
+                    <a href="https://www.instagram.com/catsglassesband/" target="_blank" rel="noopener noreferrer"
+                        class="button">The Cat's Glasses on Instagram</a>
+                    <a href="https://www.threads.net/@catsglassesband" target="_blank" rel="noopener noreferrer"
+                        class="button">The Cat's Glasses on Threads</a>
+                    <a href="https://bsky.app/profile/thecatsglasses.bsky.social" target="_blank"
+                        rel="noopener noreferrer" class="button">The Cat's Glasses on Bluesky</a>
+                        <a href="https://linktr.ee/thecatsglasses" target="_blank" rel="noopener noreferrer" class="button">Tickets & other info on Linktree</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Logos -->
+        <section id="logos">
+            <div class="service-card">
+                <h3>Logos</h3>
+                <p class="epk-note-center">(Open in new tab for larger size)</p>
+                <div class="logos-grid">
+                    <!-- Row 1 -->
+                    <div class="logo-item">
+                        <div class="media-container logo-box">
+                            <img src="images/Logo_square.png">
+                        </div>
+                        <p class="logo-desc">Band logo<br>(Design credit Caden Quintana)</p>
+                    </div>
+                    <div class="logo-item">
+                        <div class="media-container logo-box">
+                            <img src="images/studio_album_cover.jpg">
+                        </div>
+                        <p class="logo-desc">Studio album cover<br>(Design credit Anna Ruppert)</p>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="logo-item">
+                        <div class="media-container logo-box">
+                            <img src="images/live_album_cover.png">
+                        </div>
+                        <p class="logo-desc">Live album cover<br>(Design credit Anna Ruppert)</p>
+                    </div>
+                    <div class="logo-item">
+                        <div class="media-container logo-box">
+                            <img src="images/silver_in_red_album_cover_high_res.jpg">
+                        </div>
+                        <p class="logo-desc"><em>Silver in Red</em> cover art<br>(Design credit Anna Ruppert)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photos -->
+        <section id="photos">
+            <div class="service-card">
+                <h3>Photos</h3>
+                <p class="epk-note-center">(Open in new tab for larger size)</p>
+                <div class="photos-grid">
+                    <!-- Row 1 -->
+                    <div class="media-container photo-box"><img src="images/epk/beehive.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/bozeman_fire.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/bozeman_horns.jpg"></div>
+                    <!-- Row 2 -->
+                    <div class="media-container photo-box"><img src="images/epk/bwhs_cancelled.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/bwhs_wideshot.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/dazzle_candid.jpg"></div>
+                    <!-- Row 3 -->
+                    <div class="media-container photo-box"><img src="images/epk/dazzle_goofy.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/missoula_cancelled.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/missoula_goofy.jpg"></div>
+                    <!-- Row 4 -->
+                    <div class="media-container photo-box"><img src="images/epk/missoula_overshoulder.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/missoula_wideshot.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/rehearsal_goofy.jpg"></div>
+                    <!-- Row 5 -->
+                    <div class="media-container photo-box"><img src="images/epk/studio_photo_1.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/studio_photo_2.jpg"></div>
+                    <div class="media-container photo-box"><img src="images/epk/wyo_overshoulder.jpg"></div>
+                </div>
+                <p class="epk-note-center" style="margin-top: 1rem; margin-bottom: 0;">Photo credits mostly Aidan
+                    Erickson</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Horn Star Music LLC <span id="current-year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>

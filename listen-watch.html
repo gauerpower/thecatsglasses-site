@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listen &amp; Watch | The Cat's Glasses</title>
+    <meta name="description" content="Stream The Cat's Glasses on Apple Music, Tidal, Audibin, Spotify, and Amazon Music, and watch selected live and studio videos.">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .streaming-buttons {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 1.25rem;
+        }
+        .streaming-buttons .button {
+            margin-top: 0;
+            width: 100%;
+            max-width: 380px;
+            text-align: center;
+        }
+        .selected-videos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-top: 1.25rem;
+        }
+        @media (max-width: 720px) {
+            .selected-videos-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .video-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            min-width: 0;
+        }
+        .video-frame-wrap {
+            width: 100%;
+            min-width: 0;
+            aspect-ratio: 16 / 9;
+            margin: 0 0 0.75rem 0;
+            padding: 0.5rem;
+        }
+        .video-frame-wrap iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            border-radius: 4px;
+            display: block;
+        }
+        .video-title {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>The Cat's Glasses</h1>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="listen-watch.html" class="active">Listen &amp; Watch</a></li>
+                <li><a href="epk.html">EPK</a></li>
+                <li><a href="merch.html">Merch</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Listen & Watch</h2>
+        <!-- Streaming links -->
+        <section id="streaming">
+            <div class="service-card">
+                <h3>Streaming links</h3>
+                <div class="streaming-buttons">
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on Apple Music</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on Tidal</a>
+                    <a href="https://app.audibin.com/artists/the-cats-glasses" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on Audibin</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on Spotify</a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="button">The Cat's Glasses on Amazon Music</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Videos -->
+        <section id="selected-videos">
+            <div class="service-card">
+                <h3>Selected Videos</h3>
+                <div class="selected-videos-grid">
+                    <div class="video-item">
+                        <div class="media-container video-frame-wrap">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/O9yxFFf7les?si=ouoJdt0UtHRYA8TQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <p class="video-title">"Limbic Cascade"</p>
+                    </div>
+                    <div class="video-item">
+                        <div class="media-container video-frame-wrap">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/xtlunbzGYzI?si=T8daJJJ66JpnbIBy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <p class="video-title">"Let's Get Cancelled"</p>
+                    </div>
+                    <div class="video-item">
+                        <div class="media-container video-frame-wrap">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/pHf9XlEOlk0?si=6qaLxYqQdYmBnsMB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <p class="video-title">"Boppin' Somebody"</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 1.75rem;">
+                    <a href="https://www.youtube.com/@Catsglassesband" target="_blank" rel="noopener noreferrer" class="button" style="margin-top: 0;">View more on Youtube</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Horn Star Music LLC <span id="current-year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
